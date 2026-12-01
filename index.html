@@ -1,0 +1,988 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Roses Passion | طلب هدايا تراثية وتنسيق مناسبات</title>
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --primary-purple: #3B0D44;
+            --secondary-purple: #6A1B78;
+            --accent-purple: #8E24AA;
+            --light-purple: #F6ECFA;
+            --accent-gold: #D4AF37;
+            --gold-light: #F5E1A4;
+            --text-dark: #26122B;
+            --text-muted: #65526B;
+            --white: #FFFFFF;
+            --border-color: #E2D1EC;
+        }
+
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Cairo', sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #F5EEF8 0%, #E8D6F3 100%);
+            color: var(--text-dark);
+            line-height: 1.6;
+            padding: 20px 12px;
+        }
+
+        .container {
+            max-width: 780px;
+            margin: 0 auto;
+            background: var(--white);
+            border-radius: 24px;
+            box-shadow: 0 18px 45px rgba(59, 13, 68, 0.16);
+            overflow: hidden;
+            border: 1px solid var(--border-color);
+        }
+
+        /* تصميم رأس الصفحة المتوازن لملء الجوانب اليمنى واليسرى */
+        .header {
+            background: radial-gradient(circle at top right, #5B1668 0%, #3B0D44 55%, #26072D 100%);
+            color: var(--white);
+            padding: 35px 30px 45px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        /* زخارف هندسية وتراثية في الخلفية لملء الفراغات الجانبية برقي */
+        .header-decor-right {
+            position: absolute;
+            top: -40px;
+            right: -40px;
+            width: 220px;
+            height: 220px;
+            border: 2px solid rgba(212, 175, 55, 0.22);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .header-decor-right::before {
+            content: "";
+            position: absolute;
+            inset: 18px;
+            border: 1.5px dashed rgba(212, 175, 55, 0.3);
+            border-radius: 50%;
+        }
+
+        .header-decor-left {
+            position: absolute;
+            bottom: -50px;
+            left: -50px;
+            width: 240px;
+            height: 240px;
+            border: 2px solid rgba(212, 175, 55, 0.2);
+            border-radius: 50%;
+            pointer-events: none;
+        }
+        .header-decor-left::before {
+            content: "";
+            position: absolute;
+            inset: 22px;
+            border: 1.5px dashed rgba(212, 175, 55, 0.28);
+            border-radius: 50%;
+        }
+
+        .header-grid {
+            position: relative;
+            z-index: 2;
+            display: grid;
+            grid-template-columns: auto 1fr;
+            align-items: center;
+            gap: 25px;
+            text-align: right;
+        }
+
+        .logo-wrapper {
+            position: relative;
+            width: 120px;
+            height: 120px;
+            border-radius: 50%;
+            padding: 4px;
+            background: linear-gradient(135deg, var(--accent-gold), #FFF3C4, var(--accent-gold));
+            box-shadow: 0 10px 25px rgba(0, 0, 0, 0.35);
+            flex-shrink: 0;
+        }
+
+        .logo-wrapper img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            border-radius: 50%;
+            background: #2C0B33;
+            display: block;
+        }
+
+        .header-content {
+            display: flex;
+            flex-direction: column;
+            align-items: flex-start;
+        }
+
+        .badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 6px;
+            background: rgba(212, 175, 55, 0.16);
+            border: 1px solid rgba(212, 175, 55, 0.55);
+            color: var(--gold-light);
+            padding: 4px 14px;
+            border-radius: 50px;
+            font-size: 0.82rem;
+            font-weight: 700;
+            margin-bottom: 8px;
+        }
+
+        .header h1 {
+            font-size: 2.3rem;
+            font-weight: 900;
+            letter-spacing: 0.5px;
+            line-height: 1.2;
+            margin-bottom: 6px;
+            background: linear-gradient(to left, #FFFFFF, #F5E1A4);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+        }
+
+        .header p {
+            font-size: 0.96rem;
+            color: rgba(255, 255, 255, 0.9);
+            margin-bottom: 14px;
+            line-height: 1.5;
+        }
+
+        .header-tags {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 8px;
+        }
+
+        .header-tag {
+            background: rgba(255, 255, 255, 0.1);
+            border: 1px solid rgba(255, 255, 255, 0.18);
+            color: #FFF;
+            padding: 3px 12px;
+            border-radius: 8px;
+            font-size: 0.8rem;
+            font-weight: 600;
+        }
+
+        /* شريط المواقع الجغرافية المدمج أسفل الترويسة */
+        .branches-bar {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 12px;
+            padding: 18px 25px;
+            background: #FBF7FD;
+            border-bottom: 1px solid var(--border-color);
+            margin-top: -18px;
+            position: relative;
+            z-index: 3;
+            border-radius: 20px 20px 0 0;
+        }
+
+        .branch-card {
+            background: var(--white);
+            border: 1.5px solid var(--border-color);
+            border-radius: 14px;
+            padding: 12px 15px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            transition: all 0.25s ease;
+            box-shadow: 0 4px 12px rgba(59, 13, 68, 0.04);
+        }
+
+        .branch-card:hover {
+            border-color: var(--accent-gold);
+            transform: translateY(-2px);
+        }
+
+        .branch-title {
+            font-weight: 800;
+            font-size: 0.9rem;
+            color: var(--primary-purple);
+            margin-bottom: 3px;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .branch-address {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+        }
+
+        .map-link {
+            display: inline-flex;
+            align-items: center;
+            justify-content: center;
+            gap: 6px;
+            background: var(--light-purple);
+            color: var(--primary-purple);
+            text-decoration: none;
+            font-size: 0.82rem;
+            font-weight: 700;
+            padding: 6px 12px;
+            border-radius: 8px;
+            transition: background 0.2s;
+        }
+
+        .map-link:hover {
+            background: var(--secondary-purple);
+            color: var(--white);
+        }
+
+        @media (max-width: 650px) {
+            .header-grid {
+                grid-template-columns: 1fr;
+                text-align: center;
+                justify-items: center;
+                gap: 15px;
+            }
+            .header-content {
+                align-items: center;
+            }
+            .header-tags {
+                justify-content: center;
+            }
+            .branches-bar {
+                grid-template-columns: 1fr;
+                padding: 15px 18px;
+            }
+            .header h1 {
+                font-size: 1.9rem;
+            }
+        }
+
+        .form-body {
+            padding: 28px 30px 35px;
+        }
+
+        .section-title {
+            font-size: 1.15rem;
+            font-weight: 800;
+            color: var(--primary-purple);
+            margin-bottom: 16px;
+            padding-bottom: 8px;
+            border-bottom: 2px solid var(--light-purple);
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .form-group {
+            margin-bottom: 20px;
+        }
+
+        label {
+            display: block;
+            font-weight: 700;
+            margin-bottom: 7px;
+            color: var(--text-dark);
+            font-size: 0.94rem;
+        }
+
+        .required {
+            color: #D90429;
+            margin-right: 3px;
+        }
+
+        input[type="text"],
+        input[type="tel"],
+        input[type="url"],
+        input[type="number"],
+        input[type="date"],
+        select,
+        textarea {
+            width: 100%;
+            padding: 12px 15px;
+            border: 1.5px solid var(--border-color);
+            border-radius: 12px;
+            font-size: 0.94rem;
+            color: var(--text-dark);
+            background-color: #FCF9FE;
+            transition: all 0.25s ease;
+        }
+
+        input:focus, select:focus, textarea:focus {
+            outline: none;
+            border-color: var(--secondary-purple);
+            background-color: var(--white);
+            box-shadow: 0 0 0 4px rgba(106, 27, 120, 0.1);
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(160px, 1fr));
+            gap: 12px;
+        }
+
+        .service-card {
+            position: relative;
+        }
+
+        .service-card input[type="checkbox"] {
+            position: absolute;
+            opacity: 0;
+            cursor: pointer;
+        }
+
+        .service-label {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 16px 10px;
+            background: #FCF9FE;
+            border: 2px solid var(--border-color);
+            border-radius: 14px;
+            cursor: pointer;
+            transition: all 0.25s ease;
+            height: 100%;
+        }
+
+        .service-card input[type="checkbox"]:checked + .service-label {
+            background: var(--light-purple);
+            border-color: var(--secondary-purple);
+            color: var(--primary-purple);
+            box-shadow: 0 5px 15px rgba(106, 27, 120, 0.14);
+        }
+
+        .service-icon {
+            font-size: 1.8rem;
+            margin-bottom: 6px;
+        }
+
+        .radio-group {
+            display: flex;
+            gap: 12px;
+            flex-wrap: wrap;
+        }
+
+        .radio-option {
+            flex: 1;
+            min-width: 140px;
+        }
+
+        .radio-option input[type="radio"] {
+            display: none;
+        }
+
+        .radio-option label {
+            display: block;
+            text-align: center;
+            padding: 11px;
+            border: 1.5px solid var(--border-color);
+            border-radius: 10px;
+            cursor: pointer;
+            background: #FCF9FE;
+            transition: all 0.2s ease;
+            margin: 0;
+        }
+
+        .radio-option input[type="radio"]:checked + label {
+            background: var(--secondary-purple);
+            color: var(--white);
+            border-color: var(--secondary-purple);
+        }
+
+        .conditional-box {
+            background: #FAF3FD;
+            border: 1.5px dashed var(--secondary-purple);
+            border-radius: 15px;
+            padding: 20px;
+            margin-top: 15px;
+            display: none;
+            animation: fadeIn 0.35s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(-6px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        .hint-text {
+            font-size: 0.82rem;
+            color: var(--text-muted);
+            margin-top: 5px;
+            display: block;
+        }
+
+        .row-2 {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+        }
+
+        @media (max-width: 600px) {
+            .row-2 {
+                grid-template-columns: 1fr;
+            }
+            .form-body {
+                padding: 22px 18px;
+            }
+        }
+
+       /* قسم أيقونات التواصل الاجتماعي */
+.social-section {
+    background: #FAF5FC;
+    border: 1px solid var(--border-color);
+    border-radius: 16px;
+    padding: 18px;
+    text-align: center;
+    margin-bottom: 18px;
+}
+
+.social-title {
+    font-size: 0.92rem;
+    font-weight: 700;
+    color: var(--primary-purple);
+    margin-bottom: 12px;
+}
+
+.social-links {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px;
+}
+
+.social-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 7px;
+    padding: 9px 15px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-size: 0.83rem;
+    font-weight: 700;
+    color: var(--white);
+    transition: transform 0.2s ease, box-shadow 0.2s ease, filter 0.2s ease;
+    cursor: pointer;
+}
+
+/* تأثير التمرير بالماوس */
+.social-btn:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 6px 15px rgba(74, 21, 75, 0.22);
+    filter: brightness(1.08);
+}
+
+/* تأثير لحظة الضغط بالماوس أو اللمس على الهاتف */
+.social-btn:active {
+    transform: translateY(0) scale(0.96);
+    filter: brightness(0.95);
+}
+
+.bg-ig { background: linear-gradient(45deg, #f09433 0%, #e6683c 25%, #dc2743 50%, #cc2366 75%, #bc1888 100%); }
+.bg-fb { background: #1877F2; }
+.bg-tt { background: #111111; }
+
+        /* أزرار إرسال واتساب الذكية */
+        .whatsapp-actions {
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+        }
+
+        .submit-btn {
+            width: 100%;
+            border: none;
+            padding: 15px 20px;
+            font-size: 1.05rem;
+            font-weight: 800;
+            border-radius: 14px;
+            cursor: pointer;
+            transition: transform 0.2s ease, box-shadow 0.2s ease;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 10px;
+            color: var(--white);
+        }
+
+        .btn-gifts {
+            background: linear-gradient(135deg, #1E8E3E 0%, #25D366 100%);
+            box-shadow: 0 8px 18px rgba(37, 211, 102, 0.25);
+        }
+
+        .btn-events {
+            background: linear-gradient(135deg, var(--primary-purple) 0%, var(--secondary-purple) 100%);
+            box-shadow: 0 8px 18px rgba(59, 13, 68, 0.25);
+        }
+
+        .submit-btn:hover {
+            transform: translateY(-2px);
+        }
+
+        .error-msg {
+            background: #FFE5E9;
+            color: #C9184A;
+            padding: 12px 15px;
+            border-radius: 10px;
+            font-size: 0.9rem;
+            font-weight: 700;
+            margin-bottom: 15px;
+            display: none;
+            text-align: center;
+            border: 1px solid #FFB3C1;
+        }
+
+        .footer {
+            text-align: center;
+            padding: 22px 20px;
+            background: #F6ECFA;
+            color: var(--text-muted);
+            font-size: 0.85rem;
+            border-top: 1px solid var(--border-color);
+        }
+
+        .footer-links {
+            margin-top: 8px;
+            display: flex;
+            justify-content: center;
+            flex-wrap: wrap;
+            gap: 15px;
+        }
+
+        .footer-links a {
+            color: var(--primary-purple);
+            font-weight: 700;
+            text-decoration: none;
+        }
+    </style>
+</head>
+<body>
+
+<div class="container">
+    <!-- رأس الصفحة المتوازن -->
+    <div class="header">
+        <div class="header-decor-right"></div>
+        <div class="header-decor-left"></div>
+        <div class="header-grid">
+            <div class="logo-wrapper">
+                <img src="https://i.imgur.com/pBO1aWj.jpeg" onerror="this.onerror=null; this.src='';" alt="شعار Roses Passion">
+            </div>
+            <div class="header-content">
+                <h1>Roses Passion</h1>
+                <p>نصنع هداياكم بكل حب، ونزين مناسباتكم بلمسات لا تنسى.</p>
+                <div class="header-tags">
+                    <span class="header-tag">🏺 هدايا تراثية</span>
+                    <span class="header-tag">💐 باقات ورد وهدايا</span>
+                    <span class="header-tag">💍 توزيعات وأعراس</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <!-- شريط الفروع والمواقع الجغرافية -->
+    <div class="branches-bar">
+        <div class="branch-card">
+            <div>
+                <div class="branch-title">🎁 فرع الهدايا الجاهزة وباقات الورد</div>
+                <div class="branch-address">بيتا - نابلس، مقابل ملعب بلدية بيتا</div>
+            </div>
+            <a href="https://maps.app.goo.gl/DxdfHFEyfMqzrUjq6" target="_blank" rel="noopener" class="map-link">
+                <span>📍 فتح موقع الفرع على الخريطة</span>
+            </a>
+        </div>
+        <div class="branch-card">
+            <div>
+                <div class="branch-title">💍 قسم التوزيعات والأعراس والتنسيقات</div>
+                <div class="branch-address">بيتا - نابلس (ورشة التجهيز والتنسيق)</div>
+            </div>
+            <a href="https://maps.app.goo.gl/5NtoCK8pjwQyEUrq6" target="_blank" rel="noopener" class="map-link">
+                <span>📍 فتح موقع القسم على الخريطة</span>
+            </a>
+        </div>
+    </div>
+
+    <!-- نموذج الطلب -->
+    <form id="orderForm" class="form-body" novalidate>
+        <div id="errorAlert" class="error-msg"></div>
+
+        <!-- القسم الأول: اختيار الخدمات -->
+        <div class="section-title">1. ما الخدمة التي تبحث عنها اليوم؟</div>
+        <div class="form-group">
+            <label>اختر خدمة أو أكثر وسيظهر لك رقم الواتساب المختص تلقائياً <span class="required">*</span></label>
+            <div class="services-grid">
+                <div class="service-card">
+                    <input type="checkbox" id="srv_giftshop" name="service" value="هدايا جاهزة وباقات ورد" onchange="updateWhatsAppButtons()">
+                    <label for="srv_giftshop" class="service-label">
+                        <span class="service-icon">💐</span>
+                        <span>هدايا جاهزة وباقات ورد</span>
+                    </label>
+                </div>
+                <div class="service-card">
+                    <input type="checkbox" id="srv_heritage" name="service" value="هدايا تراثية مصنوعة يدوياً" onchange="updateWhatsAppButtons()">
+                    <label for="srv_heritage" class="service-label">
+                        <span class="service-icon">🏺</span>
+                        <span>هدايا تراثية يدوية</span>
+                    </label>
+                </div>
+                <div class="service-card">
+                    <input type="checkbox" id="srv_favors" name="service" value="توزيعات حفلات ومناسبات" onchange="toggleFavors(); updateWhatsAppButtons();">
+                    <label for="srv_favors" class="service-label">
+                        <span class="service-icon">🎁</span>
+                        <span>توزيعات حفلات</span>
+                    </label>
+                </div>
+                <div class="service-card">
+                    <input type="checkbox" id="srv_decor" name="service" value="تزيين أعراس وحفلات" onchange="toggleDecor(); updateWhatsAppButtons();">
+                    <label for="srv_decor" class="service-label">
+                        <span class="service-icon">💍</span>
+                        <span>تزيين أعراس وحفلات</span>
+                    </label>
+                </div>
+            </div>
+        </div>
+
+        <!-- رابط الهدية أو التصميم -->
+        <div class="form-group">
+            <label for="design_link">رابط الهدية أو التصميم (اختياري)</label>
+            <input type="url" id="design_link" placeholder="الصق هنا رابط المنشور أو الفيديو الذي أعجبك من صفحاتنا...">
+            <span class="hint-text">🔗 إذا شاهدت تصميماً محدداً على إنستغرام أو تيك توك، ضع رابطه هنا لتنفيذه لك بدقة.</span>
+        </div>
+
+        <!-- القسم الثاني: تفاصيل التوزيعات والمناسبة -->
+        <div class="section-title">2. تفاصيل التوزيعات والمناسبة</div>
+        <div class="form-group">
+            <label>هل ترغب بطلب توزيعات خاصة لحفلة أو مناسبة؟ <span class="required">*</span></label>
+            <div class="radio-group">
+                <div class="radio-option">
+                    <input type="radio" id="favors_yes" name="wants_favors" value="نعم، أرغب بتوزيعات" onclick="showFavorsBox(true); updateWhatsAppButtons();">
+                    <label for="favors_yes">نعم، أرغب بتوزيعات</label>
+                </div>
+                <div class="radio-option">
+                    <input type="radio" id="favors_no" name="wants_favors" value="لا، لا أحتاج توزيعات" onclick="showFavorsBox(false); updateWhatsAppButtons();" checked>
+                    <label for="favors_no">لا، شكراً</label>
+                </div>
+            </div>
+
+            <div id="favorsDetailsBox" class="conditional-box">
+                <div class="row-2">
+                    <div class="form-group">
+                        <label for="occasion_type">ما هي المناسبة؟ <span class="required">*</span></label>
+                        <select id="occasion_type">
+                            <option value="">-- اختر نوع المناسبة --</option>
+                            <option value="حفل زفاف">حفل زفاف 💍</option>
+                            <option value="خطوبة / كتب كتاب">خطوبة / كتب كتاب ✨</option>
+                            <option value="سهرة حناء تراثية">سهرة حناء تراثية 🌿</option>
+                            <option value="استقبال مولود جديد">استقبال مولود جديد 👶</option>
+                            <option value="حفل تخرج">حفل تخرج 🎓</option>
+                            <option value="عيد ميلاد">عيد ميلاد 🎂</option>
+                            <option value="مناسبة خاصة / أخرى">مناسبة خاصة / أخرى</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="favors_count">العدد المطلوب للتوزيعات <span class="required">*</span></label>
+                        <input type="number" id="favors_count" min="10" placeholder="مثال: 100 حبة">
+                        <span class="hint-text">💡 يُفضل طلب 10% إضافية كاحتياط للضيوف.</span>
+                    </div>
+                </div>
+
+                <div class="row-2">
+                    <div class="form-group">
+                        <label for="favor_style">نمط التوزيعات المفضل</label>
+                        <select id="favor_style">
+                            <option value="توزيعات تراثية مطرزة / يدوية">توزيعات تراثية مطرزة / يدوية</option>
+                            <option value="شوكولاتة فاخرة بتغليف خاص">شوكولاتة فاخرة بتغليف خاص</option>
+                            <option value="شموع معطرة / صابون طبيعي">شموع معطرة / صابون طبيعي</option>
+                            <option value="مباخر / مسابح / أذكار">مباخر / مسابح / أذكار</option>
+                            <option value="أرغب باقتراحات منكم">أرغب باقتراحات منكم</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="theme_colors">الألوان المطلوبة للتنسيق</label>
+                        <input type="text" id="theme_colors" placeholder="مثال: أرجواني وذهبي، أبيض وأخضر...">
+                    </div>
+                </div>
+
+                <div class="form-group" style="margin-bottom: 0;">
+                    <label for="custom_text">الأسماء أو العبارة المطلوب طباعتها/تطريزها</label>
+                    <input type="text" id="custom_text" placeholder="مثال: أفراح آل فلان - أحمد & سارة - 15/5/2026">
+                </div>
+            </div>
+        </div>
+
+        <!-- تفاصيل تزيين الأعراس والحفلات -->
+        <div id="decorDetailsBox" class="conditional-box" style="margin-bottom: 22px;">
+            <label style="color: var(--primary-purple); margin-bottom: 12px;">💐 تفاصيل خدمة تزيين الأعراس والحفلات:</label>
+            <div class="row-2">
+                <div class="form-group" style="margin-bottom: 0;">
+                    <label for="venue_type">مكان إقامة الحفل</label>
+                    <select id="venue_type">
+                        <option value="قاعة أفراح">قاعة أفراح</option>
+                        <option value="منزل / حديقة منزلية">منزل / حديقة منزلية</option>
+                        <option value="مزرعة / شاليه">مزرعة / شاليه</option>
+                        <option value="سيارة العروسين (تزيين سيارة)">سيارة العروسين فقط</option>
+                    </select>
+                </div>
+                <div class="form-group" style="margin-bottom: 0;">
+                    <label for="decor_items">عناصر التزيين المطلوبة</label>
+                    <input type="text" id="decor_items" placeholder="كوشة، ممر، طاولات، مسكة عروس...">
+                </div>
+            </div>
+        </div>
+
+        <!-- القسم الثالث: التوقيت وطريقة الاستلام -->
+        <div class="section-title">3. الموعد وطريقة الاستلام</div>
+        <div class="row-2">
+            <div class="form-group">
+                <label for="event_date">تاريخ المناسبة أو موعد التسليم المطلوب <span class="required">*</span></label>
+                <input type="date" id="event_date" required>
+            </div>
+            <div class="form-group">
+                <label for="delivery_method">طريقة الاستلام المفضلة</label>
+                <select id="delivery_method">
+                    <option value="توصيل إلى العنوان">توصيل إلى العنوان 🚚</option>
+                    <option value="استلام من فرع الهدايا (مقابل ملعب بلدية بيتا)">استلام من الفرع (مقابل ملعب بلدية بيتا) 🏪</option>
+                    <option value="استلام من قسم التوزيعات والأعراس - بيتا">استلام من قسم التوزيعات والأعراس 💍</option>
+                </select>
+            </div>
+        </div>
+
+        <!-- القسم الرابع: بيانات التواصل -->
+        <div class="section-title">4. بيانات التواصل وعنوان التوصيل</div>
+        <div class="row-2">
+            <div class="form-group">
+                <label for="client_name">الاسم الكامل <span class="required">*</span></label>
+                <input type="text" id="client_name" placeholder="أدخل اسمك الكريم" required>
+            </div>
+            <div class="form-group">
+                <label for="client_phone">رقم الهاتف / الواتساب <span class="required">*</span></label>
+                <input type="tel" id="client_phone" placeholder="مثال: 059XXXXXXX" required>
+            </div>
+        </div>
+
+        <div class="form-group">
+            <label for="client_address">المدينة والعنوان التفصيلي <span class="required">*</span></label>
+            <input type="text" id="client_address" placeholder="المدينة / القرية، اسم الشارع، أقرب معلم معروف..." required>
+        </div>
+
+        <!-- القسم الخامس: ملاحظات -->
+        <div class="section-title">5. ملاحظات أو أفكار خاصة</div>
+        <div class="form-group">
+            <label for="notes">هل لديك أي ملاحظات إضافية أو تفاصيل تود إخبارنا بها؟</label>
+            <textarea id="notes" rows="3" placeholder="اكتب هنا أي فكرة في بالك أو تفاصيل خاصة بطلبك..."></textarea>
+        </div>
+
+       <!-- قسم روابط صفحات التواصل الاجتماعي -->
+<div class="social-section">
+    <div class="social-title">تابعونا وشاهدوا أحدث أعمالنا على صفحاتنا:</div>
+    <div class="social-links">
+        
+        <!-- إنستغرام (الأعراس والتراث) -->
+        <a href="https://www.instagram.com/rosespassio.n?avpt=MWNjajRhNDJtM3M5bQ==" target="_blank" class="social-btn bg-ig">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            <span>التوزيعات والتنسيقات</span>
+        </a>
+
+        <!-- إنستغرام (الهدايا والورد) -->
+        <a href="https://www.instagram.com/rosespassiongifts?lqvp=MTZienp1a3o3YTBnYw==" target="_blank" class="social-btn bg-ig">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+            </svg>
+            <span>الهدايا والورد</span>
+        </a>
+
+        <!-- فيسبوك -->
+        <a href="https://www.facebook.com/share/19ai6QthCZ/?mibextid=wwXIfr" target="_blank" class="social-btn bg-fb">
+            <svg width="17" height="17" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/>
+            </svg>
+            <span>فيسبوك</span>
+        </a>
+
+        <!-- تيك توك 1 -->
+        <a href="https://www.tiktok.com/@roses.passion?_r=1&_t=ZS-9BqhJLHdJEC" target="_blank" class="social-btn bg-tt">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+            </svg>
+            <span>تيك توك</span>
+        </a>
+
+        <!-- تيك توك 2 -->
+        <a href="https://www.tiktok.com/@roses.passion2?_r=1&_t=ZS-9BqhMkW0UUO" target="_blank" class="social-btn bg-tt">
+            <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                <path d="M19.59 6.69a4.83 4.83 0 0 1-3.77-4.25V2h-3.45v13.67a2.89 2.89 0 0 1-5.2 1.74 2.89 2.89 0 0 1 2.31-4.64 2.93 2.93 0 0 1 .88.13V9.4a6.84 6.84 0 0 0-1-.05A6.33 6.33 0 0 0 5 20.1a6.34 6.34 0 0 0 10.86-4.43v-7a8.16 8.16 0 0 0 4.77 1.52v-3.4a4.85 4.85 0 0 1-1-.1z"/>
+            </svg>
+            <span>تيك توك</span>
+        </a>
+
+    </div>
+</div>
+
+        <!-- أزرار الإرسال عبر واتساب -->
+        <div class="whatsapp-actions" id="whatsappButtonsContainer">
+            <button type="button" id="btnSendGifts" class="submit-btn btn-gifts" onclick="submitToWhatsApp('972568988007', 'قسم الهدايا الجاهزة وباقات الورد')">
+                <span>إرسال الطلب لواتساب الهدايا الجاهزة وباقات الورد</span>
+                <span>📲</span>
+            </button>
+            <button type="button" id="btnSendEvents" class="submit-btn btn-events" onclick="submitToWhatsApp('972593828851', 'قسم التوزيعات والأعراس والهدايا التراثية')">
+                <span>إرسال الطلب لواتساب التوزيعات والأعراس والتنسيقات</span>
+                <span>📲</span>
+            </button>
+        </div>
+    </form>
+
+    <div class="footer">
+        <strong>Roses Passion</strong> - بيتا، نابلس | نصنع الجمال بأيدينا ليليق بمناسباتكم 💜
+        <div class="footer-links">
+            <a href="https://maps.app.goo.gl/DxdfHFEyfMqzrUjq6" target="_blank" rel="noopener">📍 فرع الهدايا الجاهزة (مقابل ملعب البلدية)</a>
+            <a href="https://maps.app.goo.gl/5NtoCK8pjwQyEUrq6" target="_blank" rel="noopener">📍 قسم التوزيعات والأعراس</a>
+        </div>
+    </div>
+</div>
+
+<script>
+    function showFavorsBox(show) {
+        const box = document.getElementById('favorsDetailsBox');
+        if (show) {
+            box.style.display = 'block';
+            document.getElementById('srv_favors').checked = true;
+        } else {
+            box.style.display = 'none';
+            document.getElementById('srv_favors').checked = false;
+        }
+    }
+
+    function toggleFavors() {
+        const isChecked = document.getElementById('srv_favors').checked;
+        if (isChecked) {
+            document.getElementById('favors_yes').checked = true;
+            document.getElementById('favorsDetailsBox').style.display = 'block';
+        } else {
+            document.getElementById('favors_no').checked = true;
+            document.getElementById('favorsDetailsBox').style.display = 'none';
+        }
+    }
+
+    function toggleDecor() {
+        const isChecked = document.getElementById('srv_decor').checked;
+        document.getElementById('decorDetailsBox').style.display = isChecked ? 'block' : 'none';
+    }
+
+    function updateWhatsAppButtons() {
+        const giftChecked = document.getElementById('srv_giftshop').checked;
+        const eventsChecked = document.getElementById('srv_heritage').checked ||
+                              document.getElementById('srv_favors').checked ||
+                              document.getElementById('srv_decor').checked;
+
+        const btnGifts = document.getElementById('btnSendGifts');
+        const btnEvents = document.getElementById('btnSendEvents');
+
+        if (!giftChecked && !eventsChecked) {
+            btnGifts.style.display = 'flex';
+            btnEvents.style.display = 'flex';
+        } else {
+            btnGifts.style.display = giftChecked ? 'flex' : 'none';
+            btnEvents.style.display = eventsChecked ? 'flex' : 'none';
+        }
+    }
+
+    function showError(msg) {
+        const alertBox = document.getElementById('errorAlert');
+        alertBox.textContent = msg;
+        alertBox.style.display = 'block';
+        alertBox.scrollIntoView({ behavior: 'smooth', block: 'center' });
+    }
+
+    function submitToWhatsApp(whatsappNumber, departmentName) {
+        const alertBox = document.getElementById('errorAlert');
+        alertBox.style.display = 'none';
+
+        const selectedServices = [];
+        document.querySelectorAll('input[name="service"]:checked').forEach(cb => {
+            selectedServices.push(cb.value);
+        });
+
+        if (selectedServices.length === 0) {
+            showError("⚠️ يرجى اختيار خدمة واحدة على الأقل من القسم الأول.");
+            return;
+        }
+
+        const name = document.getElementById('client_name').value.trim();
+        const phone = document.getElementById('client_phone').value.trim();
+        const address = document.getElementById('client_address').value.trim();
+        const eventDate = document.getElementById('event_date').value;
+        const deliveryMethod = document.getElementById('delivery_method').value;
+        const designLink = document.getElementById('design_link').value.trim();
+        const notes = document.getElementById('notes').value.trim();
+        const wantsFavors = document.querySelector('input[name="wants_favors"]:checked').value;
+
+        if (!eventDate) {
+            showError("⚠️ يرجى تحديد تاريخ المناسبة أو موعد التسليم المطلوب.");
+            return;
+        }
+        if (!name || !phone || !address) {
+            showError("⚠️ يرجى تعبئة الاسم الكامل ورقم الهاتف والعنوان التفصيلي.");
+            return;
+        }
+
+        if (wantsFavors === "نعم، أرغب بتوزيعات") {
+            const occasion = document.getElementById('occasion_type').value;
+            const count = document.getElementById('favors_count').value;
+            if (!occasion || !count) {
+                showError("⚠️ يرجى تحديد نوع المناسبة والعدد المطلوب للتوزيعات.");
+                return;
+            }
+        }
+
+        let message = `مرحباً *Roses Passion* 💜\nطلب جديد موجه إلى: *${departmentName}*\n\n`;
+        message += `👤 *الاسم:* ${name}\n`;
+        message += `📞 *الهاتف:* ${phone}\n`;
+        message += `📍 *العنوان:* ${address}\n`;
+        message += `🚚 *طريقة الاستلام:* ${deliveryMethod}\n`;
+        message += `📅 *التاريخ المطلوب:* ${eventDate}\n`;
+        message += `✨ *الخدمات المختارة:* ${selectedServices.join(' + ')}\n`;
+
+        if (designLink) {
+            message += `🔗 *رابط التصميم المطلوب:* ${designLink}\n`;
+        }
+
+        if (wantsFavors === "نعم، أرغب بتوزيعات") {
+            const occasion = document.getElementById('occasion_type').value;
+            const count = document.getElementById('favors_count').value;
+            const style = document.getElementById('favor_style').value;
+            const colors = document.getElementById('theme_colors').value.trim() || "غير محدد";
+            const customText = document.getElementById('custom_text').value.trim() || "لا يوجد";
+
+            message += `\n🎁 *تفاصيل التوزيعات:*\n`;
+            message += `- نوع الحفلة: ${occasion}\n`;
+            message += `- العدد المطلوب: ${count}\n`;
+            message += `- نمط التوزيعات: ${style}\n`;
+            message += `- الألوان: ${colors}\n`;
+            message += `- العبارة/الأسماء: ${customText}\n`;
+        }
+
+        if (document.getElementById('srv_decor').checked) {
+            const venue = document.getElementById('venue_type').value;
+            const decorItems = document.getElementById('decor_items').value.trim() || "غير محدد";
+            message += `\n💐 *تفاصيل التزيين:*\n`;
+            message += `- المكان: ${venue}\n`;
+            message += `- العناصر المطلوبة: ${decorItems}\n`;
+        }
+
+        if (notes) {
+            message += `\n📝 *ملاحظات إضافية:*\n${notes}\n`;
+        }
+
+        const whatsappURL = `https://wa.me/${whatsappNumber}?text=${encodeURIComponent(message)}`;
+        window.open(whatsappURL, '_blank');
+    }
+</script>
+
+</body>
+</html>
